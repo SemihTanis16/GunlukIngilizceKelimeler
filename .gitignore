@@ -5,6 +5,7 @@ android/build/
 android/app/build/
 android/local.properties
 *.apk
+!releases/*.apk
 *.aab
 *.ap_
 *.dex
