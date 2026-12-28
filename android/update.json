@@ -1,0 +1,6 @@
+{
+  "versionCode": 2,
+  "versionName": "1.1.0",
+  "apkUrl": "https://github.com/SemihTanis16/GunlukIngilizceKelimeler/releases/download/v1.1.0/GunlukIngilizceKelimeler-v1.1.apk",
+  "releaseNotes": "1. Her seviyedeki (A1→A2→B1→B2) kelimeler günlere karışık dağıtıldı. 2. Testlerde doğru/yanlış cevap sesleri, titreşim, sarsılma animasyonu, belirgin kırmızı hata uyarısı ve yanlışları tekrar çözme eklendi. 3. Uygulama içi internetten güncelleme kontrolü eklendi."
+}

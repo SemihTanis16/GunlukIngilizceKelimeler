@@ -1,0 +1,19 @@
+# Android / Gradle
+android/.gradle/
+android/.kotlin/
+android/build/
+android/app/build/
+android/local.properties
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.iml
+.idea/
+
+# Python / OS
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
